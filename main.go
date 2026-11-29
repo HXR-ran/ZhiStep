@@ -1912,11 +1912,17 @@ func main() {
 		return
 	}
 	key = token()
+	if k := strings.TrimSpace(os.Getenv("TEACHER_KEY")); k != "" {
+		key = k
+	}
 	if !loadRev() && len(arr(db["rooms"])) > 0 {
 		// No revision record yet: start high so a stale browser page cannot match.
 		rev = 1000
 	}
 	selfCode = token()[:10]
+	if c := strings.TrimSpace(os.Getenv("SELF_CODE")); c != "" {
+		selfCode = c
+	}
 	fmt.Println("Self-study AI access code (share with trusted students only): " + selfCode)
 	bindPort := strings.TrimSpace(os.Getenv("PORT"))
 	if bindPort == "" {
