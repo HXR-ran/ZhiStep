@@ -1829,13 +1829,6 @@ func handler(w http.ResponseWriter, r *http.Request) {
 	}
 }
 
-// isCDrivePath is deliberately platform-independent so the Windows drive guard can be unit-tested on other systems.
-func isCDrivePath(p string) bool {
-	p = strings.TrimSpace(strings.ReplaceAll(p, "/", `\`))
-	p = strings.TrimPrefix(p, `\\?\`)
-	return len(p) >= 2 && p[1] == ':' && (p[0] == 'C' || p[0] == 'c')
-}
-
 // lanIPv4 reports whether an interface address can be advertised as a phone-accessible URL.
 // Some campus/hotspot networks hand out public or 100.x addresses instead of RFC1918 ones,
 // so only loopback, link-local and unspecified addresses are excluded.
@@ -1856,14 +1849,6 @@ func main() {
 		exe = resolved
 	}
 	dir := filepath.Dir(exe)
-	// User requirement: this application must never place its data in C:\ or silently fall back to AppData.
-	// The whole extracted folder must be moved to D:, E:, or another non-C drive before launch.
-	if runtime.GOOS == "windows" && isCDrivePath(dir) {
-		fmt.Println("已停止启动：根据使用要求，知阶课堂不会向 C 盘写入任何应用数据。")
-		fmt.Println("请先将整个解压文件夹（包括 ZhiStep.exe 和启动脚本）移动到 D 盘、E 盘或其他非 C 盘可写目录。")
-		fmt.Println("示例：" + `D:\知阶课堂\` + "；然后重新双击“启动知阶课堂.bat”。")
-		return
-	}
 	release, lockErr := lockDirectory(filepath.Join(dir, ".zhistep.lock"))
 	if lockErr != nil {
 		fmt.Println("Cannot start: another instance may be using this folder, or the directory is not writable. Close the previous service window. Error: ", lockErr)
@@ -1876,7 +1861,7 @@ func main() {
 	f, probeErr := os.CreateTemp(dir, ".zhijie-write-test-*")
 	if probeErr != nil {
 		fmt.Println("无法在软件所在目录保存数据，程序已停止，没有改写其他位置。")
-		fmt.Println("请将整个软件文件夹移动到 D 盘、E 盘或其他可写目录。错误：" + probeErr.Error())
+		fmt.Println("请将软件文件夹放到有写入权限的目录（如桌面、文档），或以管理员身份运行。错误：" + probeErr.Error())
 		return
 	}
 	probeName := f.Name()
