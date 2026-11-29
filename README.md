@@ -63,7 +63,7 @@ go build -trimpath -ldflags="-s -w" -o ZhiStep.exe .
 - 教师端地址（每次启动生成新的私有 key）
 - 学生端地址与自学访问码
 
-Windows 下双击 `Start.cmd` 即可。程序不会向 C 盘写入应用数据，请放在 D 盘或其他非 C 盘目录运行。
+Windows 下双击 `Start.cmd` 即可。程序数据保存在软件所在目录，放在桌面、文档、D 盘等任意有写入权限的位置都可以直接运行。
 
 ## 数据与配置
 
