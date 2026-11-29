@@ -84,3 +84,14 @@ go test .
 ```
 
 覆盖数据迁移与校验、空数据保护、学生答题状态机（诊断/追问/复测/完成）、作业与课程状态、自学档案并发修订等。
+
+## 云端部署
+
+仓库已包含 `Dockerfile` 与 `render.yaml`，可直接在 Render 创建免费 Web Service：
+
+1. 用 GitHub 登录 [Render](https://dashboard.render.com)
+2. New → Blueprint，选择本仓库
+3. 按提示填写 `TEACHER_KEY`（教师端私钥），确认免费套餐并部署
+4. 部署完成后访问 `https://<服务名>.onrender.com/teacher?key=<TEACHER_KEY>`
+
+也可用任意支持 Docker 的平台：镜像监听 `PORT` 环境变量，数据文件位于容器内 `/app`，演示数据由 `deploy/demo-data.json` 提供。
