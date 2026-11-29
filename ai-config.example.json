@@ -1,0 +1,20 @@
+{
+    "enabled":  true,
+    "active":  "deepseek",
+    "providers":  {
+                      "deepseek":  {
+                                       "url":  "https://api.deepseek.com/chat/completions",
+                                       "model":  "deepseek-chat",
+                                       "key":  "",
+                                       "testedAt":  "2026-11-28T15:50:37.3908811Z",
+                                       "testOK":  true
+                                   },
+                      "local":  {
+                                    "url":  "http://127.0.0.1:11434/v1/chat/completions",
+                                    "model":  "qwen2.5:7b",
+                                    "key":  "",
+                                    "testedAt":  "2026-11-28T12:47:41.2763397Z",
+                                    "testOK":  true
+                                }
+                  }
+}

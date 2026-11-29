@@ -10,6 +10,7 @@ study-archives/
 # 密钥与配置
 ai-config.json
 *config*.json
+!ai-config.example.json
 
 # 构建产物
 ZhiStep.exe
@@ -29,6 +30,7 @@ ZhiStep098/
 
 # 旧说明文本（文件名编码异常）
 *.txt
+!使用说明.txt
 
 # 编辑器与本地文件
 .trae/
