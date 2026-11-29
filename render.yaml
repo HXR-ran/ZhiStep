@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: zhistep
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - key: TEACHER_KEY
+        sync: false
+      - key: SELF_CODE
+        value: zhistep2026
