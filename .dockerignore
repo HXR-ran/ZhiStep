@@ -1,0 +1,17 @@
+.git
+.gitignore
+*.exe
+*.zip
+*.log
+ZhiStep.exe~
+study-archives/
+classroom-data*.json
+classroom-data*.bak
+classroom-data*.rev
+ai-config.json
+run.log
+ZhiStep098/
+新建文件夹/
+楠屾敹鏍蜂緥/
+.trae/
+.screenshots/
