@@ -1,0 +1,12 @@
+/* Local EAN-13 reader. No network, no native BarcodeDetector required. */
+(function(root){
+const L=['0001101','0011001','0010011','0111101','0100011','0110001','0101111','0111011','0110111','0001011'];
+const R=L.map(s=>s.replace(/[01]/g,c=>c==='0'?'1':'0'));
+const G=R.map(s=>s.split('').reverse().join(''));
+const P=['LLLLLL','LLGLGG','LLGGLG','LLGGGL','LGLLGG','LGGLLG','LGGGLL','LGLGLG','LGLGGL','LGGLGL'];
+function valid(s){return /^97[89]\d{10}$/.test(s)&&[...s].reduce((a,c,i)=>a+Number(c)*(i%2?3:1),0)%10===0}
+function bits(s){if(s.length!==95||s.slice(0,3)!=='101'||s.slice(45,50)!=='01010'||s.slice(92)!=='101')return '';let p='',a='',b='';for(let i=0;i<6;i++){let t=s.slice(3+7*i,10+7*i),n=L.indexOf(t);if(n>=0){p+='L';a+=n}else{n=G.indexOf(t);if(n<0)return '';p+='G';a+=n}}let f=P.indexOf(p);if(f<0)return '';for(let i=0;i<6;i++){let n=R.indexOf(s.slice(50+7*i,57+7*i));if(n<0)return '';b+=n}let v=f+a+b;return valid(v)?v:''}
+function line(gray){let hist=new Array(256).fill(0);for(const g of gray)hist[g]++;let lo=0,hi=255,n=0;while(lo<255&&(n+=hist[lo])<gray.length*.08)lo++;n=0;while(hi>0&&(n+=hist[hi])<gray.length*.08)hi--;if(hi-lo<28)return '';for(const frac of [.35,.42,.5,.58,.65]){let cut=lo+(hi-lo)*frac;let r=[],last=gray[0]<cut?1:0,st=0;for(let i=1;i<=gray.length;i++){let v=i===gray.length?-1:gray[i]<cut?1:0;if(v!==last){r.push({v:last,s:st,e:i});st=i;last=v}}for(let i=0;i+58<r.length;i++){if(r[i].v!==1)continue;for(let span=58;span<=60;span++){if(i+span>=r.length)continue;let start=r[i].s,end=r[i+span].e,m=(end-start)/95;if(m<.6)continue;let guards=[0,1,2,27,28,29,30,31,span-2,span-1,span];if(guards.some(j=>{let q=(r[i+j].e-r[i+j].s)/m;return q<.3||q>2.1}))continue;for(const offset of [0,-.2,.2]){let s='';for(let k=0;k<95;k++)s+=gray[Math.max(0,Math.min(gray.length-1,Math.floor(start+(k+.5+offset)*m)))]<cut?'1':'0';let result=bits(s)||bits(s.split('').reverse().join(''));if(result)return result}}}}return ''}
+function image(data,w,h){for(const transpose of [false,true]){let length=transpose?h:w,cross=transpose?w:h;for(let i=1;i<64;i++){let y=Math.floor(cross*i/64),g=new Uint8Array(length);for(let x=0;x<length;x++){let p=4*(transpose?x*w+y:y*w+x);g[x]=(data[p]*.299+data[p+1]*.587+data[p+2]*.114)|0}let v=line(g);if(v)return v}}return ''}
+root.ISBNReader={valid,line,image};if(typeof module!=='undefined')module.exports=root.ISBNReader;
+})(typeof window==='undefined'?globalThis:window);

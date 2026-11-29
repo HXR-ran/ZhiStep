@@ -1,0 +1,2615 @@
+{
+ "generated": "2026-11-28",
+ "items": [
+  {
+   "name": "统编版（人教版）",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "全国统一使用，2019 年秋季起全面推行，现行主流版本"
+  },
+  {
+   "name": "苏教版",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "教材版本",
+   "publisher": "江苏凤凰教育出版社",
+   "version": "",
+   "author": "",
+   "note": "江苏等地区使用，逐步并入统编版"
+  },
+  {
+   "name": "北师大版",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "教材版本",
+   "publisher": "北京师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "部分地区使用"
+  },
+  {
+   "name": "人教版",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "全国使用面最广"
+  },
+  {
+   "name": "北师大版",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "北京师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "北京、广东、福建等"
+  },
+  {
+   "name": "苏教版",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "江苏凤凰教育出版社",
+   "version": "",
+   "author": "",
+   "note": "江苏、安徽等"
+  },
+  {
+   "name": "西师大版",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "西南师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "重庆、四川等"
+  },
+  {
+   "name": "青岛版",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "青岛出版社",
+   "version": "",
+   "author": "",
+   "note": "山东等"
+  },
+  {
+   "name": "冀教版",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "河北教育出版社",
+   "version": "",
+   "author": "",
+   "note": "河北等"
+  },
+  {
+   "name": "沪教版",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "上海教育出版社",
+   "version": "",
+   "author": "",
+   "note": "上海"
+  },
+  {
+   "name": "人教 PEP 版",
+   "stage": "小学",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "使用面最广，三年级起点"
+  },
+  {
+   "name": "人教新起点版",
+   "stage": "小学",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "一年级起点"
+  },
+  {
+   "name": "外研版（新标准）",
+   "stage": "小学",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "外语教学与研究出版社",
+   "version": "",
+   "author": "",
+   "note": "使用面广，三年级起点"
+  },
+  {
+   "name": "译林版",
+   "stage": "小学",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "译林出版社",
+   "version": "",
+   "author": "",
+   "note": "江苏等地区"
+  },
+  {
+   "name": "北师大版",
+   "stage": "小学",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "北京师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "北京等地区"
+  },
+  {
+   "name": "沪教版（牛津）",
+   "stage": "小学",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "上海教育出版社",
+   "version": "",
+   "author": "",
+   "note": "上海等地区"
+  },
+  {
+   "name": "湘少版",
+   "stage": "小学",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "湖南少年儿童出版社",
+   "version": "",
+   "author": "",
+   "note": "湖南等地区"
+  },
+  {
+   "name": "闽教版",
+   "stage": "小学",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "福建教育出版社",
+   "version": "",
+   "author": "",
+   "note": "福建等地区"
+  },
+  {
+   "name": "冀教版",
+   "stage": "小学",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "河北教育出版社",
+   "version": "",
+   "author": "",
+   "note": "河北等地区"
+  },
+  {
+   "name": "教科版",
+   "stage": "小学",
+   "subject": "科学",
+   "type": "教材版本",
+   "publisher": "教育科学出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "苏教版",
+   "stage": "小学",
+   "subject": "科学",
+   "type": "教材版本",
+   "publisher": "江苏凤凰教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "人教版",
+   "stage": "小学",
+   "subject": "科学",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "粤教版",
+   "stage": "小学",
+   "subject": "科学",
+   "type": "教材版本",
+   "publisher": "广东教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "统编版",
+   "stage": "小学",
+   "subject": "道德与法治",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "《5·3 天天练》语文",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "同步教辅",
+   "publisher": "首都师范大学出版社 / 曲一线",
+   "version": "",
+   "author": "",
+   "note": "与教材同步，每日一练，含字词、阅读、写作"
+  },
+  {
+   "name": "《黄冈小状元·作业本》",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "同步教辅",
+   "publisher": "龙门书局",
+   "version": "",
+   "author": "",
+   "note": "基础巩固型，题量适中，使用面极广"
+  },
+  {
+   "name": "《黄冈小状元·同步作文》",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "同步教辅",
+   "publisher": "龙门书局",
+   "version": "",
+   "author": "",
+   "note": "作文专项，范文 + 方法"
+  },
+  {
+   "name": "《尖子生题库》",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "同步教辅",
+   "publisher": "辽宁教育出版社",
+   "version": "",
+   "author": "",
+   "note": "分层训练，拔高题较多"
+  },
+  {
+   "name": "《实验班提优训练》",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "同步教辅",
+   "publisher": "江苏人民出版社",
+   "version": "",
+   "author": "",
+   "note": "同步提优，难度高于普通同步"
+  },
+  {
+   "name": "《小学语文默写能手》",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "同步教辅",
+   "publisher": "江苏人民出版社",
+   "version": "",
+   "author": "",
+   "note": "字词默写专项"
+  },
+  {
+   "name": "《新黑马阅读》",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "同步教辅",
+   "publisher": "吉林大学出版社",
+   "version": "",
+   "author": "",
+   "note": "现代文阅读专项"
+  },
+  {
+   "name": "《一本·阅读训练 100 篇》",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "同步教辅",
+   "publisher": "湖南教育出版社",
+   "version": "",
+   "author": "",
+   "note": "阅读理解专项，分年级"
+  },
+  {
+   "name": "《5·3 天天练》数学",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "同步教辅",
+   "publisher": "首都师范大学出版社 / 曲一线",
+   "version": "",
+   "author": "",
+   "note": "同步每日练，含计算与思维训练"
+  },
+  {
+   "name": "《黄冈小状元·作业本》",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "同步教辅",
+   "publisher": "龙门书局",
+   "version": "",
+   "author": "",
+   "note": "与教材版本对应，基础扎实"
+  },
+  {
+   "name": "《口算天天练》",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "同步教辅",
+   "publisher": "华东师范大学出版社 / 人民教育出版社 / 江苏人民出版社",
+   "version": "",
+   "author": "",
+   "note": "计算能力专项，多社均有同名系列"
+  },
+  {
+   "name": "《实验班提优训练》",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "同步教辅",
+   "publisher": "江苏人民出版社",
+   "version": "",
+   "author": "",
+   "note": "同步提优"
+  },
+  {
+   "name": "《尖子生题库》",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "同步教辅",
+   "publisher": "辽宁教育出版社",
+   "version": "",
+   "author": "",
+   "note": "分层拔高"
+  },
+  {
+   "name": "《举一反三》",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "同步教辅",
+   "publisher": "陕西人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "奥数入门，与校内同步结合"
+  },
+  {
+   "name": "《5·3 天天练》英语",
+   "stage": "小学",
+   "subject": "英语",
+   "type": "同步教辅",
+   "publisher": "首都师范大学出版社 / 曲一线",
+   "version": "",
+   "author": "",
+   "note": "同步听说读写训练"
+  },
+  {
+   "name": "《黄冈小状元·作业本》英语",
+   "stage": "小学",
+   "subject": "英语",
+   "type": "同步教辅",
+   "publisher": "龙门书局",
+   "version": "",
+   "author": "",
+   "note": "与版本对应"
+  },
+  {
+   "name": "《英语同步练习册》",
+   "stage": "小学",
+   "subject": "英语",
+   "type": "同步教辅",
+   "publisher": "人民教育出版社 / 外语教学与研究出版社 / 译林出版社",
+   "version": "",
+   "author": "",
+   "note": "与各自版本教材配套使用"
+  },
+  {
+   "name": "《小学英语语法》系列",
+   "stage": "小学",
+   "subject": "英语",
+   "type": "同步教辅",
+   "publisher": "外语教学与研究出版社 / 华东师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "语法专项"
+  },
+  {
+   "name": "《英语阅读 100 篇》",
+   "stage": "小学",
+   "subject": "英语",
+   "type": "同步教辅",
+   "publisher": "外语教学与研究出版社",
+   "version": "",
+   "author": "",
+   "note": "阅读专项"
+  },
+  {
+   "name": "《小学作文大全》",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "专项与拔高",
+   "publisher": "湖南教育出版社 / 江苏人民出版社 / 吉林大学出版社",
+   "version": "",
+   "author": "",
+   "note": "范文 + 素材，多社均有同名书"
+  },
+  {
+   "name": "《作文九问》",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "专项与拔高",
+   "publisher": "江苏人民出版社",
+   "version": "",
+   "author": "",
+   "note": "写作方法类"
+  },
+  {
+   "name": "《小学语文词语手册》",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "专项与拔高",
+   "publisher": "人民教育出版社 / 江苏凤凰教育出版社",
+   "version": "",
+   "author": "",
+   "note": "与对应版本教材配套"
+  },
+  {
+   "name": "《小学生必背古诗词 75 首 + 80 首》",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "专项与拔高",
+   "publisher": "人民教育出版社 / 商务印书馆 / 湖南教育出版社",
+   "version": "",
+   "author": "",
+   "note": "课标推荐篇目"
+  },
+  {
+   "name": "《口算题卡》",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "专项与拔高",
+   "publisher": "华东师范大学出版社 / 江苏人民出版社 / 河北教育出版社",
+   "version": "",
+   "author": "",
+   "note": "每日计算训练"
+  },
+  {
+   "name": "《小学数学应用题大全》",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "专项与拔高",
+   "publisher": "湖南教育出版社 / 吉林大学出版社",
+   "version": "",
+   "author": "",
+   "note": "题型分类训练"
+  },
+  {
+   "name": "《举一反三》",
+   "stage": "小学",
+   "subject": "综合",
+   "type": "奥数与思维训练",
+   "publisher": "陕西人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "与校内同步结合的奥数入门书"
+  },
+  {
+   "name": "《学而思秘籍》",
+   "stage": "小学",
+   "subject": "综合",
+   "type": "奥数与思维训练",
+   "publisher": "现代教育出版社",
+   "version": "",
+   "author": "",
+   "note": "学而思体系，分年级分模块"
+  },
+  {
+   "name": "《高思学校竞赛数学导引》",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "奥数与思维训练",
+   "publisher": "华东师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "竞赛体系经典，题量大"
+  },
+  {
+   "name": "《奥数教程》",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "奥数与思维训练",
+   "publisher": "华东师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "单墫主编，体系完整"
+  },
+  {
+   "name": "《仁华学校奥林匹克数学课本》",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "奥数与思维训练",
+   "publisher": "中国大百科全书出版社",
+   "version": "",
+   "author": "",
+   "note": "经典竞赛教材"
+  },
+  {
+   "name": "《数学思维训练》系列",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "奥数与思维训练",
+   "publisher": "华东师范大学出版社 / 陕西人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "思维拓展"
+  },
+  {
+   "name": "《小升初总复习》系列（江苏人民出版社、陕西人民教育出版社等）",
+   "stage": "小学",
+   "subject": "综合",
+   "type": "升学与衔接",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "语数英综合复习"
+  },
+  {
+   "name": "《小升初真题分类汇编》",
+   "stage": "小学",
+   "subject": "综合",
+   "type": "升学与衔接",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "各地真题"
+  },
+  {
+   "name": "《拼音》《识字》衔接教材",
+   "stage": "小学",
+   "subject": "语文",
+   "type": "升学与衔接",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "入学准备"
+  },
+  {
+   "name": "《小升初衔接教材》",
+   "stage": "小学",
+   "subject": "综合",
+   "type": "升学与衔接",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "暑假过渡"
+  },
+  {
+   "name": "华杯赛、希望杯历年真题",
+   "stage": "小学",
+   "subject": "数学",
+   "type": "升学与衔接",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "杯赛备考"
+  },
+  {
+   "name": "统编版",
+   "stage": "初中",
+   "subject": "语文",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "统编版",
+   "stage": "初中",
+   "subject": "历史",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "统编版",
+   "stage": "初中",
+   "subject": "道德与法治",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "人教版",
+   "stage": "初中",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "全国使用面最广"
+  },
+  {
+   "name": "北师大版",
+   "stage": "初中",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "北京师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "北京、广东、福建等"
+  },
+  {
+   "name": "华东师大版",
+   "stage": "初中",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "华东师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "上海、江苏、浙江等"
+  },
+  {
+   "name": "苏科版",
+   "stage": "初中",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "江苏科学技术出版社",
+   "version": "",
+   "author": "",
+   "note": "江苏等"
+  },
+  {
+   "name": "湘教版",
+   "stage": "初中",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "湖南教育出版社",
+   "version": "",
+   "author": "",
+   "note": "湖南等"
+  },
+  {
+   "name": "沪科版",
+   "stage": "初中",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "上海科学技术出版社",
+   "version": "",
+   "author": "",
+   "note": "上海、安徽等"
+  },
+  {
+   "name": "冀教版",
+   "stage": "初中",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "河北教育出版社",
+   "version": "",
+   "author": "",
+   "note": "河北等"
+  },
+  {
+   "name": "人教版（新目标 Go for it!）",
+   "stage": "初中",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "使用面最广"
+  },
+  {
+   "name": "外研版",
+   "stage": "初中",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "外语教学与研究出版社",
+   "version": "",
+   "author": "",
+   "note": "使用面广"
+  },
+  {
+   "name": "译林版",
+   "stage": "初中",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "译林出版社",
+   "version": "",
+   "author": "",
+   "note": "江苏等"
+  },
+  {
+   "name": "仁爱版（Project English）",
+   "stage": "初中",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "科学普及出版社",
+   "version": "",
+   "author": "",
+   "note": "福建、湖南等"
+  },
+  {
+   "name": "北师大版",
+   "stage": "初中",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "北京师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "北京等"
+  },
+  {
+   "name": "沪教牛津版",
+   "stage": "初中",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "上海教育出版社",
+   "version": "",
+   "author": "",
+   "note": "上海等"
+  },
+  {
+   "name": "冀教版",
+   "stage": "初中",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "河北教育出版社",
+   "version": "",
+   "author": "",
+   "note": "河北等"
+  },
+  {
+   "name": "人教版",
+   "stage": "初中",
+   "subject": "地理",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "湘教版",
+   "stage": "初中",
+   "subject": "地理",
+   "type": "教材版本",
+   "publisher": "湖南教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "中图版",
+   "stage": "初中",
+   "subject": "地理",
+   "type": "教材版本",
+   "publisher": "中国地图出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "鲁教版",
+   "stage": "初中",
+   "subject": "地理",
+   "type": "教材版本",
+   "publisher": "山东教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "粤人版",
+   "stage": "初中",
+   "subject": "地理",
+   "type": "教材版本",
+   "publisher": "广东人民出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "商务星球版",
+   "stage": "初中",
+   "subject": "地理",
+   "type": "教材版本",
+   "publisher": "商务印书馆",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "《5·3 天天练》",
+   "stage": "初中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "首都师范大学出版社 / 曲一线",
+   "version": "",
+   "author": "",
+   "note": "同步每日一练，基础 + 提优"
+  },
+  {
+   "name": "《一遍过》",
+   "stage": "初中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "天星教育",
+   "version": "",
+   "author": "",
+   "note": "同步训练，题量足，难度分层"
+  },
+  {
+   "name": "《实验班提优训练》",
+   "stage": "初中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "江苏人民出版社",
+   "version": "",
+   "author": "",
+   "note": "同步提优，适合中等偏上"
+  },
+  {
+   "name": "《尖子生题库》",
+   "stage": "初中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "辽宁教育出版社",
+   "version": "",
+   "author": "",
+   "note": "分层拔高"
+  },
+  {
+   "name": "《典中点》",
+   "stage": "初中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "中国和平出版社",
+   "version": "",
+   "author": "",
+   "note": "同步 + 综合"
+  },
+  {
+   "name": "《教材全解》",
+   "stage": "初中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "陕西人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "讲解型，配套教材精讲"
+  },
+  {
+   "name": "《教材完全解读》",
+   "stage": "初中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "中国青年出版社",
+   "version": "",
+   "author": "",
+   "note": "讲解型，知识点梳理详细"
+  },
+  {
+   "name": "《倍速学习法》",
+   "stage": "初中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "首都师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "讲解 + 练习"
+  },
+  {
+   "name": "《5·3 天天练》语文",
+   "stage": "初中",
+   "subject": "语文",
+   "type": "同步教辅",
+   "publisher": "曲一线",
+   "version": "",
+   "author": "",
+   "note": "阅读 + 文言文 + 写作"
+  },
+  {
+   "name": "《文言文全解》",
+   "stage": "初中",
+   "subject": "语文",
+   "type": "同步教辅",
+   "publisher": "陕西人民教育出版社 / 中国青年出版社",
+   "version": "",
+   "author": "",
+   "note": "文言文专项"
+  },
+  {
+   "name": "《中考作文》系列",
+   "stage": "初中",
+   "subject": "语文",
+   "type": "同步教辅",
+   "publisher": "湖南教育出版社 / 江苏人民出版社",
+   "version": "",
+   "author": "",
+   "note": "写作专项"
+  },
+  {
+   "name": "《名著导读》",
+   "stage": "初中",
+   "subject": "语文",
+   "type": "同步教辅",
+   "publisher": "人民教育出版社 / 陕西人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "课标名著阅读"
+  },
+  {
+   "name": "《5·3 天天练》数学",
+   "stage": "初中",
+   "subject": "数学",
+   "type": "同步教辅",
+   "publisher": "曲一线",
+   "version": "",
+   "author": "",
+   "note": "同步 + 提优"
+  },
+  {
+   "name": "《一遍过》数学",
+   "stage": "初中",
+   "subject": "数学",
+   "type": "同步教辅",
+   "publisher": "天星教育",
+   "version": "",
+   "author": "",
+   "note": "分层训练"
+  },
+  {
+   "name": "《培优新方法》",
+   "stage": "初中",
+   "subject": "数学",
+   "type": "同步教辅",
+   "publisher": "湖北教育出版社",
+   "version": "",
+   "author": "",
+   "note": "拔高专项"
+  },
+  {
+   "name": "《初中数学解题方法大全》",
+   "stage": "初中",
+   "subject": "数学",
+   "type": "同步教辅",
+   "publisher": "华东师范大学出版社 / 湖北教育出版社",
+   "version": "",
+   "author": "",
+   "note": "方法总结"
+  },
+  {
+   "name": "《5·3 天天练》英语",
+   "stage": "初中",
+   "subject": "英语",
+   "type": "同步教辅",
+   "publisher": "曲一线",
+   "version": "",
+   "author": "",
+   "note": "同步听说读写"
+  },
+  {
+   "name": "《一遍过》英语",
+   "stage": "初中",
+   "subject": "英语",
+   "type": "同步教辅",
+   "publisher": "天星教育",
+   "version": "",
+   "author": "",
+   "note": "分层训练"
+  },
+  {
+   "name": "《英语语法》专项",
+   "stage": "初中",
+   "subject": "英语",
+   "type": "同步教辅",
+   "publisher": "外语教学与研究出版社 / 华东师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "语法系统梳理"
+  },
+  {
+   "name": "《英语阅读 100 篇》",
+   "stage": "初中",
+   "subject": "英语",
+   "type": "同步教辅",
+   "publisher": "外语教学与研究出版社 / 上海外语教育出版社",
+   "version": "",
+   "author": "",
+   "note": "阅读专项"
+  },
+  {
+   "name": "《英语听力》专项",
+   "stage": "初中",
+   "subject": "英语",
+   "type": "同步教辅",
+   "publisher": "外语教学与研究出版社 / 上海交通大学出版社",
+   "version": "",
+   "author": "",
+   "note": "听力训练"
+  },
+  {
+   "name": "《5·3 天天练》物理/化学",
+   "stage": "初中",
+   "subject": "物理 / 化学",
+   "type": "同步教辅",
+   "publisher": "曲一线",
+   "version": "",
+   "author": "",
+   "note": "同步训练"
+  },
+  {
+   "name": "《一遍过》物理/化学",
+   "stage": "初中",
+   "subject": "物理 / 化学",
+   "type": "同步教辅",
+   "publisher": "天星教育",
+   "version": "",
+   "author": "",
+   "note": "分层训练"
+  },
+  {
+   "name": "《实验班提优训练》",
+   "stage": "初中",
+   "subject": "物理 / 化学",
+   "type": "同步教辅",
+   "publisher": "江苏人民出版社",
+   "version": "",
+   "author": "",
+   "note": "提优"
+  },
+  {
+   "name": "《初中物理/化学实验》专项",
+   "stage": "初中",
+   "subject": "物理 / 化学",
+   "type": "同步教辅",
+   "publisher": "江苏人民出版社 / 湖北教育出版社",
+   "version": "",
+   "author": "",
+   "note": "实验题专项"
+  },
+  {
+   "name": "《5·3 天天练》系列",
+   "stage": "初中",
+   "subject": "生物 / 历史 / 道法 / 地理",
+   "type": "同步教辅",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "各科同步"
+  },
+  {
+   "name": "《一遍过》系列",
+   "stage": "初中",
+   "subject": "生物 / 历史 / 道法 / 地理",
+   "type": "同步教辅",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "各科同步"
+  },
+  {
+   "name": "《教材全解》系列",
+   "stage": "初中",
+   "subject": "生物 / 历史 / 道法 / 地理",
+   "type": "同步教辅",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "各科讲解"
+  },
+  {
+   "name": "《历史/道法时政热点》",
+   "stage": "初中",
+   "subject": "生物 / 历史 / 道法 / 地理",
+   "type": "同步教辅",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "文科时政专项"
+  },
+  {
+   "name": "《5 年中考 3 年模拟》（5·3）",
+   "stage": "初中",
+   "subject": "综合",
+   "type": "中考总复习",
+   "publisher": "首都师范大学出版社 / 曲一线",
+   "version": "",
+   "author": "",
+   "note": "中考总复习经典，真题 + 模拟"
+  },
+  {
+   "name": "《万唯中考试题研究》",
+   "stage": "初中",
+   "subject": "综合",
+   "type": "中考总复习",
+   "publisher": "陕西万唯教育",
+   "version": "",
+   "author": "",
+   "note": "分省版本，研究卷 + 真题"
+  },
+  {
+   "name": "《中考必刷题》",
+   "stage": "初中",
+   "subject": "综合",
+   "type": "中考总复习",
+   "publisher": "理想树 / 众望",
+   "version": "",
+   "author": "",
+   "note": "题量大，分层训练"
+  },
+  {
+   "name": "《试题研究》",
+   "stage": "初中",
+   "subject": "综合",
+   "type": "中考总复习",
+   "publisher": "万唯教育",
+   "version": "",
+   "author": "",
+   "note": "分省专用，贴近本地考情"
+  },
+  {
+   "name": "《中考复习讲义》",
+   "stage": "初中",
+   "subject": "综合",
+   "type": "中考总复习",
+   "publisher": "陕西人民教育出版社 / 江苏人民出版社",
+   "version": "",
+   "author": "",
+   "note": "知识点梳理"
+  },
+  {
+   "name": "《中考真题分类汇编》",
+   "stage": "初中",
+   "subject": "综合",
+   "type": "中考总复习",
+   "publisher": "天星教育 / 首都师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "按题型分类"
+  },
+  {
+   "name": "《中考满分作文》",
+   "stage": "初中",
+   "subject": "语文",
+   "type": "中考总复习",
+   "publisher": "湖南教育出版社 / 江苏人民出版社",
+   "version": "",
+   "author": "",
+   "note": "写作专项"
+  },
+  {
+   "name": "《中考英语听力》专项",
+   "stage": "初中",
+   "subject": "英语",
+   "type": "中考总复习",
+   "publisher": "外语教学与研究出版社 / 上海交通大学出版社",
+   "version": "",
+   "author": "",
+   "note": "听力训练"
+  },
+  {
+   "name": "《初中数学竞赛教程》",
+   "stage": "初中",
+   "subject": "数学",
+   "type": "竞赛与拔高",
+   "publisher": "华东师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "竞赛体系"
+  },
+  {
+   "name": "《奥数教程》（初中）",
+   "stage": "初中",
+   "subject": "数学",
+   "type": "竞赛与拔高",
+   "publisher": "华东师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "单墫主编"
+  },
+  {
+   "name": "《培优新方法》",
+   "stage": "初中",
+   "subject": "数学",
+   "type": "竞赛与拔高",
+   "publisher": "湖北教育出版社",
+   "version": "",
+   "author": "",
+   "note": "中考拔高"
+  },
+  {
+   "name": "《初中物理竞赛教程》",
+   "stage": "初中",
+   "subject": "物理",
+   "type": "竞赛与拔高",
+   "publisher": "华东师范大学出版社 / 中国科学技术大学出版社",
+   "version": "",
+   "author": "",
+   "note": "竞赛入门"
+  },
+  {
+   "name": "《初中化学竞赛教程》",
+   "stage": "初中",
+   "subject": "化学",
+   "type": "竞赛与拔高",
+   "publisher": "华东师范大学出版社 / 中国科学技术大学出版社",
+   "version": "",
+   "author": "",
+   "note": "竞赛入门"
+  },
+  {
+   "name": "《信息学奥赛一本通》",
+   "stage": "初中",
+   "subject": "信息学",
+   "type": "竞赛与拔高",
+   "publisher": "电子工业出版社",
+   "version": "",
+   "author": "",
+   "note": "CSP-J/S 入门"
+  },
+  {
+   "name": "统编版（必修 + 选择性必修）",
+   "stage": "高中",
+   "subject": "语文",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "统编版（中外历史纲要 + 选择性必修）",
+   "stage": "高中",
+   "subject": "历史",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "统编版（必修 + 选择性必修）",
+   "stage": "高中",
+   "subject": "思想政治",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "人教 A 版",
+   "stage": "高中",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "使用面最广，新教材分必修 1–2 + 选择性必修 1–3"
+  },
+  {
+   "name": "人教 B 版",
+   "stage": "高中",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "部分省份使用"
+  },
+  {
+   "name": "北师大版",
+   "stage": "高中",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "北京师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "北京等地区"
+  },
+  {
+   "name": "苏教版",
+   "stage": "高中",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "江苏凤凰教育出版社",
+   "version": "",
+   "author": "",
+   "note": "江苏等地区"
+  },
+  {
+   "name": "湘教版",
+   "stage": "高中",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "湖南教育出版社",
+   "version": "",
+   "author": "",
+   "note": "湖南等地区"
+  },
+  {
+   "name": "沪教版",
+   "stage": "高中",
+   "subject": "数学",
+   "type": "教材版本",
+   "publisher": "上海教育出版社",
+   "version": "",
+   "author": "",
+   "note": "上海"
+  },
+  {
+   "name": "人教版（2019 新教材）",
+   "stage": "高中",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "使用面最广，必修 1–3 + 选择性必修 1–4"
+  },
+  {
+   "name": "外研版",
+   "stage": "高中",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "外语教学与研究出版社",
+   "version": "",
+   "author": "",
+   "note": "使用面广"
+  },
+  {
+   "name": "北师大版",
+   "stage": "高中",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "北京师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "北京等"
+  },
+  {
+   "name": "译林版",
+   "stage": "高中",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "译林出版社",
+   "version": "",
+   "author": "",
+   "note": "江苏等"
+  },
+  {
+   "name": "冀教版",
+   "stage": "高中",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "河北教育出版社",
+   "version": "",
+   "author": "",
+   "note": "河北等"
+  },
+  {
+   "name": "上外版",
+   "stage": "高中",
+   "subject": "英语",
+   "type": "教材版本",
+   "publisher": "上海外语教育出版社",
+   "version": "",
+   "author": "",
+   "note": "上海等"
+  },
+  {
+   "name": "人教版",
+   "stage": "高中",
+   "subject": "地理",
+   "type": "教材版本",
+   "publisher": "人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "湘教版",
+   "stage": "高中",
+   "subject": "地理",
+   "type": "教材版本",
+   "publisher": "湖南教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "中图版",
+   "stage": "高中",
+   "subject": "地理",
+   "type": "教材版本",
+   "publisher": "中国地图出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "鲁教版",
+   "stage": "高中",
+   "subject": "地理",
+   "type": "教材版本",
+   "publisher": "山东教育出版社",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "《5·3 高中同步》（5 年高考 3 年模拟·同步版）",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "首都师范大学出版社 / 曲一线",
+   "version": "",
+   "author": "",
+   "note": "同步 + 高考真题，使用面最广"
+  },
+  {
+   "name": "《步步高》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "江西高校出版社",
+   "version": "",
+   "author": "",
+   "note": "讲练结合，分层训练"
+  },
+  {
+   "name": "《教材完全解读》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "中国青年出版社",
+   "version": "",
+   "author": "",
+   "note": "讲解型，知识点梳理细致"
+  },
+  {
+   "name": "《教材帮》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "天星教育",
+   "version": "",
+   "author": "",
+   "note": "讲解 + 练习，图文并茂"
+  },
+  {
+   "name": "《一遍过》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "天星教育",
+   "version": "",
+   "author": "",
+   "note": "同步分层训练"
+  },
+  {
+   "name": "《高中必刷题》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "理想树 / 众望",
+   "version": "",
+   "author": "",
+   "note": "题量大，分层"
+  },
+  {
+   "name": "《实验班提优训练》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "江苏人民出版社",
+   "version": "",
+   "author": "",
+   "note": "同步提优"
+  },
+  {
+   "name": "《优化设计》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "江西高校出版社 / 陕西人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "同步训练，学校常用"
+  },
+  {
+   "name": "《金版新学案》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "同步教辅",
+   "publisher": "北京教育出版社 / 江苏人民出版社",
+   "version": "",
+   "author": "",
+   "note": "同步学案"
+  },
+  {
+   "name": "《5·3 高中同步语文》《文言文全解》《高考作文素材》",
+   "stage": "高中",
+   "subject": "语文",
+   "type": "同步教辅",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "《5·3 高中同步数学》《教材完全解读》《培优新方法》",
+   "stage": "高中",
+   "subject": "数学",
+   "type": "同步教辅",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "《5·3 高中同步英语》《英语语法专项》《阅读 150 篇》",
+   "stage": "高中",
+   "subject": "英语",
+   "type": "同步教辅",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "《5·3 高中同步物理》《步步高》《实验班提优训练》",
+   "stage": "高中",
+   "subject": "物理",
+   "type": "同步教辅",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "《5·3 高中同步化学》《步步高》《教材帮》",
+   "stage": "高中",
+   "subject": "化学",
+   "type": "同步教辅",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "《5·3 高中同步生物》《一遍过》",
+   "stage": "高中",
+   "subject": "生物",
+   "type": "同步教辅",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "《5·3 高中同步历史》《教材完全解读》",
+   "stage": "高中",
+   "subject": "历史",
+   "type": "同步教辅",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "《5·3 高中同步政治》《时政热点》",
+   "stage": "高中",
+   "subject": "政治",
+   "type": "同步教辅",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "《5·3 高中同步地理》《一遍过》",
+   "stage": "高中",
+   "subject": "地理",
+   "type": "同步教辅",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": ""
+  },
+  {
+   "name": "《5 年高考 3 年模拟》（5·3 高考版）",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "高考总复习",
+   "publisher": "首都师范大学出版社 / 曲一线",
+   "version": "",
+   "author": "",
+   "note": "高考总复习第一品牌，真题 + 模拟 + 解析"
+  },
+  {
+   "name": "《高考必刷题》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "高考总复习",
+   "publisher": "理想树 / 众望",
+   "version": "",
+   "author": "",
+   "note": "题量大，分层刷题，适合基础到中上"
+  },
+  {
+   "name": "《步步高·大一轮复习讲义》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "高考总复习",
+   "publisher": "江西高校出版社",
+   "version": "",
+   "author": "",
+   "note": "一轮复习讲练结合"
+  },
+  {
+   "name": "《优化设计·一轮/二轮》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "高考总复习",
+   "publisher": "江西高校出版社 / 陕西人民教育出版社",
+   "version": "",
+   "author": "",
+   "note": "学校常用复习资料"
+  },
+  {
+   "name": "《高考一遍过》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "高考总复习",
+   "publisher": "天星教育",
+   "version": "",
+   "author": "",
+   "note": "分层训练"
+  },
+  {
+   "name": "《试题调研》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "高考总复习",
+   "publisher": "天星教育",
+   "version": "",
+   "author": "",
+   "note": "期刊型，每月一辑，紧跟考情"
+  },
+  {
+   "name": "《高考真题分类汇编》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "高考总复习",
+   "publisher": "天星教育 / 首都师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "按题型/知识点分类"
+  },
+  {
+   "name": "《高考满分作文》",
+   "stage": "高中",
+   "subject": "语文",
+   "type": "高考总复习",
+   "publisher": "湖南教育出版社 / 江苏人民出版社",
+   "version": "",
+   "author": "",
+   "note": "写作专项"
+  },
+  {
+   "name": "《高考英语 3500 词》",
+   "stage": "高中",
+   "subject": "英语",
+   "type": "高考总复习",
+   "publisher": "上海交通大学出版社 / 外语教学与研究出版社",
+   "version": "",
+   "author": "",
+   "note": "词汇专项"
+  },
+  {
+   "name": "《高考数学压轴题》系列",
+   "stage": "高中",
+   "subject": "数学",
+   "type": "高考总复习",
+   "publisher": "华东师范大学出版社 / 浙江大学出版社",
+   "version": "",
+   "author": "",
+   "note": "压轴题专项"
+  },
+  {
+   "name": "《高中数学竞赛教程》",
+   "stage": "高中",
+   "subject": "数学",
+   "type": "竞赛与强基",
+   "publisher": "华东师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "竞赛体系"
+  },
+  {
+   "name": "《奥数教程》（高中）",
+   "stage": "高中",
+   "subject": "数学",
+   "type": "竞赛与强基",
+   "publisher": "华东师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "单墫主编"
+  },
+  {
+   "name": "《数学奥林匹克小丛书》",
+   "stage": "高中",
+   "subject": "数学",
+   "type": "竞赛与强基",
+   "publisher": "华东师范大学出版社",
+   "version": "",
+   "author": "",
+   "note": "专题分册"
+  },
+  {
+   "name": "《数学竞赛中的数论问题》",
+   "stage": "高中",
+   "subject": "数学",
+   "type": "竞赛与强基",
+   "publisher": "华东师范大学出版社 / 中国科学技术大学出版社",
+   "version": "",
+   "author": "",
+   "note": "数论专题"
+  },
+  {
+   "name": "《高中物理竞赛教程》",
+   "stage": "高中",
+   "subject": "物理",
+   "type": "竞赛与强基",
+   "publisher": "华东师范大学出版社 / 中国科学技术大学出版社",
+   "version": "",
+   "author": "",
+   "note": "竞赛体系"
+  },
+  {
+   "name": "《物理竞赛教程》（程稼夫）",
+   "stage": "高中",
+   "subject": "物理",
+   "type": "竞赛与强基",
+   "publisher": "中国科学技术大学出版社",
+   "version": "",
+   "author": "",
+   "note": "经典教材"
+  },
+  {
+   "name": "《高中化学竞赛教程》",
+   "stage": "高中",
+   "subject": "化学",
+   "type": "竞赛与强基",
+   "publisher": "华东师范大学出版社 / 浙江大学出版社",
+   "version": "",
+   "author": "",
+   "note": "竞赛体系"
+  },
+  {
+   "name": "《高中生物竞赛教程》",
+   "stage": "高中",
+   "subject": "生物",
+   "type": "竞赛与强基",
+   "publisher": "华东师范大学出版社 / 浙江大学出版社",
+   "version": "",
+   "author": "",
+   "note": "竞赛体系"
+  },
+  {
+   "name": "《信息学奥赛一本通》",
+   "stage": "高中",
+   "subject": "信息学",
+   "type": "竞赛与强基",
+   "publisher": "电子工业出版社",
+   "version": "",
+   "author": "",
+   "note": "CSP/NOIP"
+  },
+  {
+   "name": "《强基计划校测真题》",
+   "stage": "高中",
+   "subject": "综合",
+   "type": "竞赛与强基",
+   "publisher": "华东师范大学出版社 / 上海交通大学出版社",
+   "version": "",
+   "author": "",
+   "note": "校测备考"
+  },
+  {
+   "name": "《高等数学》（第七版/第八版）",
+   "stage": "大学及以上",
+   "subject": "高等数学",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "同济大学数学系 / 高等教育出版社",
+   "note": "工科；国内使用面最广的高数教材"
+  },
+  {
+   "name": "《高等数学》",
+   "stage": "大学及以上",
+   "subject": "高等数学",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "华东师范大学数学系 / 高等教育出版社",
+   "note": "师范/理科；理论性较强"
+  },
+  {
+   "name": "《微积分》",
+   "stage": "大学及以上",
+   "subject": "高等数学",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "中国人民大学 / 高等教育出版社",
+   "note": "经管；经管类微积分"
+  },
+  {
+   "name": "《数学分析》",
+   "stage": "大学及以上",
+   "subject": "高等数学",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "华东师范大学数学系 / 高等教育出版社",
+   "note": "数学专业；数学系经典"
+  },
+  {
+   "name": "《吉米多维奇数学分析习题集》",
+   "stage": "大学及以上",
+   "subject": "高等数学",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "高等教育出版社",
+   "note": "数学专业；经典习题集"
+  },
+  {
+   "name": "《高等数学辅导及习题精解》",
+   "stage": "大学及以上",
+   "subject": "高等数学",
+   "type": "大学教材",
+   "publisher": "中国政法大学出版社",
+   "version": "",
+   "author": "高等教育出版社 / 中国政法大学出版社",
+   "note": "配套；同济版配套辅导"
+  },
+  {
+   "name": "《高等数学同步辅导》",
+   "stage": "大学及以上",
+   "subject": "高等数学",
+   "type": "大学教材",
+   "publisher": "汤家凤 等",
+   "version": "",
+   "author": "张宇 / 汤家凤 等",
+   "note": "配套；考研向辅导书"
+  },
+  {
+   "name": "《线性代数》（第六版/第七版）",
+   "stage": "大学及以上",
+   "subject": "线性代数",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "同济大学数学系 / 高等教育出版社",
+   "note": "工科；使用面最广"
+  },
+  {
+   "name": "《线性代数》",
+   "stage": "大学及以上",
+   "subject": "线性代数",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "清华大学 / 高等教育出版社",
+   "note": "工科；部分院校使用"
+  },
+  {
+   "name": "《线性代数》",
+   "stage": "大学及以上",
+   "subject": "线性代数",
+   "type": "大学教材",
+   "publisher": "中国人民大学出版社",
+   "version": "",
+   "author": "赵树嫄 / 中国人民大学出版社",
+   "note": "经管；经管类经典"
+  },
+  {
+   "name": "《线性代数及其应用》",
+   "stage": "大学及以上",
+   "subject": "线性代数",
+   "type": "大学教材",
+   "publisher": "机械工业出版社",
+   "version": "",
+   "author": "David C. Lay / 机械工业出版社",
+   "note": "理工；英文经典译本，直观易懂"
+  },
+  {
+   "name": "《高等代数》",
+   "stage": "大学及以上",
+   "subject": "线性代数",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "北京大学数学系 / 高等教育出版社",
+   "note": "数学专业；数学系经典"
+  },
+  {
+   "name": "《线性代数辅导及习题精解》",
+   "stage": "大学及以上",
+   "subject": "线性代数",
+   "type": "大学教材",
+   "publisher": "中国政法大学出版社",
+   "version": "",
+   "author": "高等教育出版社 / 中国政法大学出版社",
+   "note": "配套；同济版配套"
+  },
+  {
+   "name": "《概率论与数理统计》（第四版/第五版）",
+   "stage": "大学及以上",
+   "subject": "概率论与数理统计",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "盛骤、谢式千、潘承毅 / 高等教育出版社",
+   "note": "工科；浙大版，使用面最广"
+  },
+  {
+   "name": "《概率论与数理统计》",
+   "stage": "大学及以上",
+   "subject": "概率论与数理统计",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "茆诗松 / 高等教育出版社",
+   "note": "统计专业；理论深入"
+  },
+  {
+   "name": "《概率论与数理统计》",
+   "stage": "大学及以上",
+   "subject": "概率论与数理统计",
+   "type": "大学教材",
+   "publisher": "中国科学技术大学出版社",
+   "version": "",
+   "author": "陈希孺 / 中国科学技术大学出版社",
+   "note": "数学专业；经典"
+  },
+  {
+   "name": "《概率论与数理统计辅导及习题精解》",
+   "stage": "大学及以上",
+   "subject": "概率论与数理统计",
+   "type": "大学教材",
+   "publisher": "中国政法大学出版社",
+   "version": "",
+   "author": "高等教育出版社 / 中国政法大学出版社",
+   "note": "配套；浙大版配套"
+  },
+  {
+   "name": "《C 程序设计》（第五版）",
+   "stage": "大学及以上",
+   "subject": "计算机与编程",
+   "type": "大学教材",
+   "publisher": "清华大学出版社",
+   "version": "",
+   "author": "谭浩强 / 清华大学出版社",
+   "note": "国内 C 语言入门使用面最广"
+  },
+  {
+   "name": "《C Primer Plus》",
+   "stage": "大学及以上",
+   "subject": "计算机与编程",
+   "type": "大学教材",
+   "publisher": "人民邮电出版社",
+   "version": "",
+   "author": "Stephen Prata / 人民邮电出版社",
+   "note": "C 语言经典，讲解细致"
+  },
+  {
+   "name": "《C++ Primer》",
+   "stage": "大学及以上",
+   "subject": "计算机与编程",
+   "type": "大学教材",
+   "publisher": "电子工业出版社",
+   "version": "",
+   "author": "Stanley B. Lippman / 电子工业出版社",
+   "note": "C++ 经典"
+  },
+  {
+   "name": "《Java 核心技术》",
+   "stage": "大学及以上",
+   "subject": "计算机与编程",
+   "type": "大学教材",
+   "publisher": "机械工业出版社",
+   "version": "",
+   "author": "Cay S. Horstmann / 机械工业出版社",
+   "note": "Java 经典"
+  },
+  {
+   "name": "《Python 编程：从入门到实践》",
+   "stage": "大学及以上",
+   "subject": "计算机与编程",
+   "type": "大学教材",
+   "publisher": "人民邮电出版社",
+   "version": "",
+   "author": "Eric Matthes / 人民邮电出版社",
+   "note": "Python 入门经典"
+  },
+  {
+   "name": "《数据结构》（C 语言版）",
+   "stage": "大学及以上",
+   "subject": "计算机与编程",
+   "type": "大学教材",
+   "publisher": "清华大学出版社",
+   "version": "",
+   "author": "严蔚敏 / 清华大学出版社",
+   "note": "国内数据结构经典教材"
+  },
+  {
+   "name": "《算法导论》",
+   "stage": "大学及以上",
+   "subject": "计算机与编程",
+   "type": "大学教材",
+   "publisher": "机械工业出版社",
+   "version": "",
+   "author": "Thomas H. Cormen / 机械工业出版社",
+   "note": "算法权威教材"
+  },
+  {
+   "name": "《计算机组成原理》",
+   "stage": "大学及以上",
+   "subject": "计算机与编程",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "唐朔飞 / 高等教育出版社",
+   "note": "408 经典"
+  },
+  {
+   "name": "《操作系统概念》",
+   "stage": "大学及以上",
+   "subject": "计算机与编程",
+   "type": "大学教材",
+   "publisher": "机械工业出版社",
+   "version": "",
+   "author": "Abraham Silberschatz / 机械工业出版社",
+   "note": "操作系统经典"
+  },
+  {
+   "name": "《计算机网络》（第七版）",
+   "stage": "大学及以上",
+   "subject": "计算机与编程",
+   "type": "大学教材",
+   "publisher": "电子工业出版社",
+   "version": "",
+   "author": "谢希仁 / 电子工业出版社",
+   "note": "国内网络经典教材"
+  },
+  {
+   "name": "《计算机网络：自顶向下方法》",
+   "stage": "大学及以上",
+   "subject": "计算机与编程",
+   "type": "大学教材",
+   "publisher": "机械工业出版社",
+   "version": "",
+   "author": "James F. Kurose / 机械工业出版社",
+   "note": "网络经典"
+  },
+  {
+   "name": "《数据库系统概论》",
+   "stage": "大学及以上",
+   "subject": "计算机与编程",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "王珊、萨师煊 / 高等教育出版社",
+   "note": "数据库经典"
+  },
+  {
+   "name": "《深入理解计算机系统》（CSAPP）",
+   "stage": "大学及以上",
+   "subject": "计算机与编程",
+   "type": "大学教材",
+   "publisher": "机械工业出版社",
+   "version": "",
+   "author": "Randal E. Bryant / 机械工业出版社",
+   "note": "系统方向必读"
+  },
+  {
+   "name": "《代码大全》",
+   "stage": "大学及以上",
+   "subject": "计算机与编程",
+   "type": "大学教材",
+   "publisher": "电子工业出版社",
+   "version": "",
+   "author": "Steve McConnell / 电子工业出版社",
+   "note": "软件工程经典"
+  },
+  {
+   "name": "《大学英语四级真题》（星火英语）",
+   "stage": "大学及以上",
+   "subject": "英语四六级",
+   "type": "考试资料",
+   "publisher": "上海交通大学出版社",
+   "version": "",
+   "author": "",
+   "note": "真题 + 解析，使用面广"
+  },
+  {
+   "name": "《四级词汇》（星火 / 新东方）",
+   "stage": "大学及以上",
+   "subject": "英语四六级",
+   "type": "考试资料",
+   "publisher": "上海交通大学出版社 / 浙江教育出版社",
+   "version": "",
+   "author": "",
+   "note": "词汇专项"
+  },
+  {
+   "name": "《四级听力专项》",
+   "stage": "大学及以上",
+   "subject": "英语四六级",
+   "type": "考试资料",
+   "publisher": "上海交通大学出版社 / 世界图书出版公司",
+   "version": "",
+   "author": "",
+   "note": "听力训练"
+  },
+  {
+   "name": "《四级写作与翻译》",
+   "stage": "大学及以上",
+   "subject": "英语四六级",
+   "type": "考试资料",
+   "publisher": "上海交通大学出版社 / 世界图书出版公司",
+   "version": "",
+   "author": "",
+   "note": "写作翻译专项"
+  },
+  {
+   "name": "《大学英语六级真题》（星火英语）",
+   "stage": "大学及以上",
+   "subject": "英语四六级",
+   "type": "考试资料",
+   "publisher": "上海交通大学出版社",
+   "version": "",
+   "author": "",
+   "note": "真题 + 解析"
+  },
+  {
+   "name": "《六级词汇》",
+   "stage": "大学及以上",
+   "subject": "英语四六级",
+   "type": "考试资料",
+   "publisher": "上海交通大学出版社 / 浙江教育出版社",
+   "version": "",
+   "author": "",
+   "note": "词汇专项"
+  },
+  {
+   "name": "《新东方四级/六级系列》",
+   "stage": "大学及以上",
+   "subject": "英语四六级",
+   "type": "考试资料",
+   "publisher": "浙江教育出版社",
+   "version": "",
+   "author": "",
+   "note": "新东方体系"
+  },
+  {
+   "name": "《华研外语四六级系列》",
+   "stage": "大学及以上",
+   "subject": "英语四六级",
+   "type": "考试资料",
+   "publisher": "世界图书出版公司",
+   "version": "",
+   "author": "",
+   "note": "华研体系，解析详细"
+  },
+  {
+   "name": "《考研数学复习全书》",
+   "stage": "大学及以上",
+   "subject": "考研 · 公共课",
+   "type": "考试资料",
+   "publisher": "西安交通大学出版社",
+   "version": "",
+   "author": "李永乐、王式安 / 西安交通大学出版社",
+   "note": "考研数学经典"
+  },
+  {
+   "name": "《考研数学基础 30 讲》",
+   "stage": "大学及以上",
+   "subject": "考研 · 公共课",
+   "type": "考试资料",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "张宇 / 高等教育出版社",
+   "note": "基础阶段"
+  },
+  {
+   "name": "《考研数学 1000 题》",
+   "stage": "大学及以上",
+   "subject": "考研 · 公共课",
+   "type": "考试资料",
+   "publisher": "张宇",
+   "version": "",
+   "author": "张宇",
+   "note": "强化刷题"
+  },
+  {
+   "name": "《汤家凤考研数学系列》",
+   "stage": "大学及以上",
+   "subject": "考研 · 公共课",
+   "type": "考试资料",
+   "publisher": "汤家凤",
+   "version": "",
+   "author": "汤家凤",
+   "note": "基础扎实型"
+  },
+  {
+   "name": "《考研数学真题》",
+   "stage": "大学及以上",
+   "subject": "考研 · 公共课",
+   "type": "考试资料",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "西安交通大学出版社 / 高等教育出版社",
+   "note": "历年真题"
+  },
+  {
+   "name": "《考研英语词汇》（恋练有词）",
+   "stage": "大学及以上",
+   "subject": "考研 · 公共课",
+   "type": "考试资料",
+   "publisher": "浙江教育出版社",
+   "version": "",
+   "author": "朱伟 / 浙江教育出版社",
+   "note": "词汇经典"
+  },
+  {
+   "name": "《考研英语真题》（黄皮书）",
+   "stage": "大学及以上",
+   "subject": "考研 · 公共课",
+   "type": "考试资料",
+   "publisher": "世界图书出版公司",
+   "version": "",
+   "author": "张剑 / 世界图书出版公司",
+   "note": "真题解析权威"
+  },
+  {
+   "name": "《考研英语阅读 150 篇》",
+   "stage": "大学及以上",
+   "subject": "考研 · 公共课",
+   "type": "考试资料",
+   "publisher": "世界图书出版公司",
+   "version": "",
+   "author": "西安交通大学出版社 / 世界图书出版公司",
+   "note": "阅读专项"
+  },
+  {
+   "name": "《考研英语写作》",
+   "stage": "大学及以上",
+   "subject": "考研 · 公共课",
+   "type": "考试资料",
+   "publisher": "王江涛",
+   "version": "",
+   "author": "王江涛",
+   "note": "写作专项"
+  },
+  {
+   "name": "《肖秀荣考研政治》系列（1000 题、八套卷、四套卷）",
+   "stage": "大学及以上",
+   "subject": "考研 · 公共课",
+   "type": "考试资料",
+   "publisher": "国家开放大学出版社",
+   "version": "",
+   "author": "肖秀荣 / 国家开放大学出版社",
+   "note": "考研政治第一品牌"
+  },
+  {
+   "name": "《考研政治大纲解析》",
+   "stage": "大学及以上",
+   "subject": "考研 · 公共课",
+   "type": "考试资料",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "高等教育出版社",
+   "note": "官方大纲"
+  },
+  {
+   "name": "《徐涛考研政治核心考案》",
+   "stage": "大学及以上",
+   "subject": "考研 · 公共课",
+   "type": "考试资料",
+   "publisher": "徐涛",
+   "version": "",
+   "author": "徐涛",
+   "note": "讲解清晰"
+  },
+  {
+   "name": "王道考研系列（数据结构、组成原理、操作系统、网络）",
+   "stage": "大学及以上",
+   "subject": "考研 · 专业课",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "408 备考主流"
+  },
+  {
+   "name": "天勤考研系列",
+   "stage": "大学及以上",
+   "subject": "考研 · 专业课",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "408 备考"
+  },
+  {
+   "name": "《西方经济学》（高鸿业）",
+   "stage": "大学及以上",
+   "subject": "考研 · 专业课",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "考研经典"
+  },
+  {
+   "name": "《管理学》（罗宾斯）",
+   "stage": "大学及以上",
+   "subject": "考研 · 专业课",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "考研经典"
+  },
+  {
+   "name": "《法硕联考考试分析》",
+   "stage": "大学及以上",
+   "subject": "考研 · 专业课",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "法硕官方教材"
+  },
+  {
+   "name": "《教育学基础》（十二校联编）",
+   "stage": "大学及以上",
+   "subject": "考研 · 专业课",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "教育学经典"
+  },
+  {
+   "name": "《普通心理学》（彭聃龄）",
+   "stage": "大学及以上",
+   "subject": "考研 · 专业课",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "心理学经典"
+  },
+  {
+   "name": "《西医综合》系列",
+   "stage": "大学及以上",
+   "subject": "考研 · 专业课",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "医学考研"
+  },
+  {
+   "name": "《大学物理》",
+   "stage": "大学及以上",
+   "subject": "大学公共课与其他",
+   "type": "大学教材",
+   "publisher": "高等教育出版社 / 人民教育出版社 / 机械工业出版社",
+   "version": "",
+   "author": "",
+   "note": "理工科必修"
+  },
+  {
+   "name": "《大学物理学》",
+   "stage": "大学及以上",
+   "subject": "大学公共课与其他",
+   "type": "大学教材",
+   "publisher": "张三慧 / 清华大学出版社",
+   "version": "",
+   "author": "",
+   "note": "经典教材"
+  },
+  {
+   "name": "《新视野大学英语》",
+   "stage": "大学及以上",
+   "subject": "大学公共课与其他",
+   "type": "大学教材",
+   "publisher": "外语教学与研究出版社",
+   "version": "",
+   "author": "",
+   "note": "使用面广"
+  },
+  {
+   "name": "《全新版大学英语》",
+   "stage": "大学及以上",
+   "subject": "大学公共课与其他",
+   "type": "大学教材",
+   "publisher": "上海外语教育出版社",
+   "version": "",
+   "author": "",
+   "note": "使用面广"
+  },
+  {
+   "name": "《新编大学英语》",
+   "stage": "大学及以上",
+   "subject": "大学公共课与其他",
+   "type": "大学教材",
+   "publisher": "外语教学与研究出版社",
+   "version": "",
+   "author": "",
+   "note": "使用面广"
+  },
+  {
+   "name": "《马克思主义基本原理》",
+   "stage": "大学及以上",
+   "subject": "大学公共课与其他",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "",
+   "note": "统编教材"
+  },
+  {
+   "name": "《毛泽东思想和中国特色社会主义理论体系概论》",
+   "stage": "大学及以上",
+   "subject": "大学公共课与其他",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "",
+   "note": "统编教材"
+  },
+  {
+   "name": "《中国近现代史纲要》",
+   "stage": "大学及以上",
+   "subject": "大学公共课与其他",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "",
+   "note": "统编教材"
+  },
+  {
+   "name": "《思想道德与法治》",
+   "stage": "大学及以上",
+   "subject": "大学公共课与其他",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "",
+   "note": "统编教材"
+  },
+  {
+   "name": "《习近平新时代中国特色社会主义思想概论》",
+   "stage": "大学及以上",
+   "subject": "大学公共课与其他",
+   "type": "大学教材",
+   "publisher": "高等教育出版社",
+   "version": "",
+   "author": "",
+   "note": "统编教材"
+  },
+  {
+   "name": "《大学体育教程》",
+   "stage": "大学及以上",
+   "subject": "大学公共课与其他",
+   "type": "大学教材",
+   "publisher": "高等教育出版社 / 北京体育大学出版社",
+   "version": "",
+   "author": "",
+   "note": "公共体育"
+  },
+  {
+   "name": "《军事理论教程》",
+   "stage": "大学及以上",
+   "subject": "大学公共课与其他",
+   "type": "大学教材",
+   "publisher": "高等教育出版社 / 国防大学出版社",
+   "version": "",
+   "author": "",
+   "note": "国防教育"
+  },
+  {
+   "name": "《教育教学知识与能力》《综合素质》",
+   "stage": "大学及以上",
+   "subject": "职业资格考试",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "中公、华图、粉笔等版本"
+  },
+  {
+   "name": "《全国计算机等级考试二级教程》",
+   "stage": "大学及以上",
+   "subject": "职业资格考试",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "教育部考试中心"
+  },
+  {
+   "name": "《初级会计实务》《经济法基础》",
+   "stage": "大学及以上",
+   "subject": "职业资格考试",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "财政部指定教材"
+  },
+  {
+   "name": "《会计》《审计》《财务成本管理》等",
+   "stage": "大学及以上",
+   "subject": "职业资格考试",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "中注协指定教材"
+  },
+  {
+   "name": "《行测》《申论》",
+   "stage": "大学及以上",
+   "subject": "职业资格考试",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "中公、华图、粉笔"
+  },
+  {
+   "name": "《国家统一法律职业资格考试辅导用书》",
+   "stage": "大学及以上",
+   "subject": "职业资格考试",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "司法部指定教材"
+  },
+  {
+   "name": "《建设工程法规及相关知识》等",
+   "stage": "大学及以上",
+   "subject": "职业资格考试",
+   "type": "考试资料",
+   "publisher": "",
+   "version": "",
+   "author": "",
+   "note": "住建部指定教材"
+  }
+ ]
+}

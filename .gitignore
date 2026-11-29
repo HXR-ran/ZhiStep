@@ -1,0 +1,39 @@
+# 运行数据（含真实学生信息，禁止提交）
+classroom-data.json
+classroom-data.json.rev
+classroom-data.json.prev
+classroom-data*.json
+classroom-data*.bak
+classroom-data*.json.*
+study-archives/
+
+# 密钥与配置
+ai-config.json
+*config*.json
+
+# 构建产物
+ZhiStep.exe
+ZhiStep.exe~
+*.exe
+
+# 运行时锁与日志
+*.lock
+.zhistep.lock
+*.log
+
+# 旧副本与临时目录
+ZhiStep098/
+新建文件夹/
+楠屾敹鏍蜂緥/
+*.zip
+
+# 旧说明文本（文件名编码异常）
+*.txt
+
+# 编辑器与本地文件
+.trae/
+.screenshots/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

@@ -1,0 +1,707 @@
+{
+ "version": 3,
+ "rooms": [],
+ "materials": [],
+ "bank": [
+  {
+   "title": "求函数的导数",
+   "formula": "y = (2x + 1)³",
+   "options": [
+    "3(2x + 1)²",
+    "6(2x + 1)³",
+    "6(2x + 1)²",
+    "不确定"
+   ],
+   "answer": 2,
+   "errors": {
+    "0": "chain",
+    "1": "power",
+    "3": "unknown"
+   },
+   "id": "diagnostic",
+   "topic": "复合函数求导",
+   "kind": "诊断",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "title": "内层函数的导数是什么？",
+   "formula": "u = 2x + 1",
+   "options": [
+    "2",
+    "1",
+    "不确定"
+   ],
+   "answer": 0,
+   "id": "follow_chain",
+   "topic": "复合函数求导",
+   "kind": "追问",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "title": "幂函数的导数是什么？",
+   "formula": "y = u³",
+   "options": [
+    "3u²",
+    "3u³",
+    "不确定"
+   ],
+   "answer": 0,
+   "id": "follow_power",
+   "topic": "幂函数求导",
+   "kind": "追问",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "title": "幂函数的导数是什么？",
+   "formula": "y = u²",
+   "options": [
+    "2u",
+    "u²",
+    "不确定"
+   ],
+   "answer": 0,
+   "id": "follow_unknown",
+   "topic": "复合函数求导",
+   "kind": "追问",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "title": "针对性复测：链式法则",
+   "formula": "y = (3x + 2)²",
+   "options": [
+    "2(3x + 2)",
+    "6(3x + 2)",
+    "不确定"
+   ],
+   "answer": 1,
+   "id": "practice_chain",
+   "topic": "复合函数求导",
+   "kind": "复测",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "title": "针对性复测：内层导数",
+   "formula": "y = (4x + 1)²",
+   "options": [
+    "2(4x + 1)",
+    "8(4x + 1)",
+    "不确定"
+   ],
+   "answer": 1,
+   "id": "practice_linear",
+   "topic": "复合函数求导",
+   "kind": "复测",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "title": "针对性复测：幂次变化",
+   "formula": "y = (x + 1)⁴",
+   "options": [
+    "4(x + 1)⁴",
+    "4(x + 1)³",
+    "不确定"
+   ],
+   "answer": 1,
+   "id": "practice_power",
+   "topic": "幂函数求导",
+   "kind": "复测",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "title": "迁移练习：复合函数",
+   "formula": "y = (x² + 1)³",
+   "options": [
+    "3(x² + 1)²",
+    "6x(x² + 1)²",
+    "不确定"
+   ],
+   "answer": 1,
+   "id": "advanced",
+   "topic": "复合函数求导",
+   "kind": "复测",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "d_power",
+   "kind": "诊断",
+   "topic": "幂函数求导",
+   "formula": "y = x⁵",
+   "options": [
+    "5x⁴",
+    "5x⁵",
+    "x⁴",
+    "不确定"
+   ],
+   "answer": 0,
+   "errors": {
+    "1": "power",
+    "2": "power",
+    "3": "unknown"
+   },
+   "title": "求函数的导数",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "d_chain2",
+   "kind": "诊断",
+   "topic": "复合函数求导",
+   "formula": "y = (4x − 1)²",
+   "options": [
+    "2(4x − 1)",
+    "8(4x − 1)",
+    "8(4x − 1)²",
+    "不确定"
+   ],
+   "answer": 1,
+   "errors": {
+    "0": "chain",
+    "2": "power",
+    "3": "unknown"
+   },
+   "title": "求函数的导数",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "d_chain3",
+   "kind": "诊断",
+   "topic": "复合函数求导",
+   "formula": "y = (x² + 2)⁴",
+   "options": [
+    "4(x² + 2)³",
+    "8x(x² + 2)³",
+    "8x(x² + 2)⁴",
+    "不确定"
+   ],
+   "answer": 1,
+   "errors": {
+    "0": "chain",
+    "2": "power",
+    "3": "unknown"
+   },
+   "title": "求函数的导数",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "d_power2",
+   "kind": "诊断",
+   "topic": "幂函数求导",
+   "formula": "y = 3x⁴",
+   "options": [
+    "12x³",
+    "3x³",
+    "12x⁴",
+    "不确定"
+   ],
+   "answer": 0,
+   "errors": {
+    "1": "power",
+    "2": "power",
+    "3": "unknown"
+   },
+   "title": "求函数的导数",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "p_power2",
+   "kind": "复测",
+   "topic": "幂函数求导",
+   "formula": "y = 2x⁵",
+   "options": [
+    "10x⁴",
+    "10x⁵",
+    "2x⁴",
+    "不确定"
+   ],
+   "answer": 0,
+   "errors": {},
+   "title": "求函数的导数",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "p_power3",
+   "kind": "复测",
+   "topic": "幂函数求导",
+   "formula": "y = x⁶",
+   "options": [
+    "6x⁵",
+    "6x⁶",
+    "x⁵",
+    "不确定"
+   ],
+   "answer": 0,
+   "errors": {},
+   "title": "求函数的导数",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "p_chain2",
+   "kind": "复测",
+   "topic": "复合函数求导",
+   "formula": "y = (5x + 2)³",
+   "options": [
+    "3(5x + 2)²",
+    "15(5x + 2)²",
+    "15(5x + 2)³",
+    "不确定"
+   ],
+   "answer": 1,
+   "errors": {},
+   "title": "求函数的导数",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "p_chain3",
+   "kind": "复测",
+   "topic": "复合函数求导",
+   "formula": "y = (2x² + 1)²",
+   "options": [
+    "2(2x² + 1)",
+    "8x(2x² + 1)",
+    "4x(2x² + 1)",
+    "不确定"
+   ],
+   "answer": 1,
+   "errors": {},
+   "title": "求函数的导数",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "f_power2",
+   "kind": "追问",
+   "topic": "幂函数求导",
+   "formula": "u³ 的求导指数是多少？",
+   "options": [
+    "2",
+    "3",
+    "不确定"
+   ],
+   "answer": 0,
+   "errors": {},
+   "title": "确认解题思路",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "f_chain2",
+   "kind": "追问",
+   "topic": "复合函数求导",
+   "formula": "u = 4x − 1 的导数是多少？",
+   "options": [
+    "4",
+    "1",
+    "不确定"
+   ],
+   "answer": 0,
+   "errors": {},
+   "title": "确认解题思路",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "d_power3",
+   "kind": "诊断",
+   "topic": "幂函数求导",
+   "formula": "y = 7x³",
+   "options": [
+    "21x²",
+    "7x²",
+    "21x³",
+    "不确定"
+   ],
+   "answer": 0,
+   "errors": {
+    "1": "power",
+    "2": "power",
+    "3": "unknown"
+   },
+   "title": "求函数的导数",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "d_chain4",
+   "kind": "诊断",
+   "topic": "复合函数求导",
+   "formula": "y = (3x + 4)⁴",
+   "options": [
+    "4(3x + 4)³",
+    "12(3x + 4)³",
+    "12(3x + 4)⁴",
+    "不确定"
+   ],
+   "answer": 1,
+   "errors": {
+    "0": "chain",
+    "2": "power",
+    "3": "unknown"
+   },
+   "title": "求函数的导数",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "p_power4",
+   "kind": "复测",
+   "topic": "幂函数求导",
+   "formula": "y = 4x³",
+   "options": [
+    "12x²",
+    "4x²",
+    "12x³",
+    "不确定"
+   ],
+   "answer": 0,
+   "errors": {},
+   "title": "求函数的导数",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "p_power5",
+   "kind": "复测",
+   "topic": "幂函数求导",
+   "formula": "y = 5x²",
+   "options": [
+    "10x",
+    "5x",
+    "10x²",
+    "不确定"
+   ],
+   "answer": 0,
+   "errors": {},
+   "title": "求函数的导数",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "p_chain4",
+   "kind": "复测",
+   "topic": "复合函数求导",
+   "formula": "y = (6x − 1)²",
+   "options": [
+    "2(6x − 1)",
+    "12(6x − 1)",
+    "12(6x − 1)²",
+    "不确定"
+   ],
+   "answer": 1,
+   "errors": {},
+   "title": "求函数的导数",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "id": "p_chain5",
+   "kind": "复测",
+   "topic": "复合函数求导",
+   "formula": "y = (x² − 1)³",
+   "options": [
+    "3(x² − 1)²",
+    "6x(x² − 1)²",
+    "6x(x² − 1)³",
+    "不确定"
+   ],
+   "answer": 1,
+   "errors": {},
+   "title": "求函数的导数",
+   "reviewed": true,
+   "subject": "数学"
+  },
+  {
+   "title": "修辞手法",
+   "formula": "“月光如流水一般，静静地泻在这一片叶子和花上”用了什么修辞？",
+   "options": [
+    "比喻",
+    "夸张",
+    "排比",
+    "反复"
+   ],
+   "answer": 0,
+   "errors": {
+    "1": "chain",
+    "2": "power",
+    "3": "unknown"
+   },
+   "id": "c_xiuci",
+   "topic": "修辞手法",
+   "kind": "诊断",
+   "subject": "语文",
+   "reviewed": true
+  },
+  {
+   "title": "复习：修辞手法",
+   "formula": "“他跑得比兔子还快”主要用了什么修辞？",
+   "options": [
+    "夸张",
+    "比喻",
+    "拟人",
+    "反问"
+   ],
+   "answer": 0,
+   "errors": {},
+   "id": "c_xiuci2",
+   "topic": "修辞手法",
+   "kind": "复测",
+   "subject": "语文",
+   "reviewed": true
+  },
+  {
+   "title": "一般现在时",
+   "formula": "She ____ to school every day.",
+   "options": [
+    "go",
+    "goes",
+    "went",
+    "going"
+   ],
+   "answer": 1,
+   "errors": {},
+   "id": "e_tense",
+   "topic": "一般现在时",
+   "kind": "诊断",
+   "subject": "英语",
+   "reviewed": true
+  },
+  {
+   "title": "复习：一般过去时",
+   "formula": "They ____ basketball yesterday.",
+   "options": [
+    "play",
+    "plays",
+    "played",
+    "playing"
+   ],
+   "answer": 2,
+   "errors": {},
+   "id": "e_tense2",
+   "topic": "一般过去时",
+   "kind": "复测",
+   "subject": "英语",
+   "reviewed": true
+  },
+  {
+   "title": "牛顿第二定律",
+   "formula": "质量 2 kg 的物体受到 6 N 的合力，加速度是多少？",
+   "options": [
+    "2 m/s²",
+    "3 m/s²",
+    "12 m/s²",
+    "不确定"
+   ],
+   "answer": 1,
+   "errors": {},
+   "id": "ph_newton",
+   "topic": "牛顿第二定律",
+   "kind": "诊断",
+   "subject": "物理",
+   "reviewed": true
+  },
+  {
+   "title": "复习：匀变速直线运动",
+   "formula": "速度由 2 m/s 增到 6 m/s 用时 2 s，加速度是多少？",
+   "options": [
+    "1 m/s²",
+    "2 m/s²",
+    "4 m/s²",
+    "不确定"
+   ],
+   "answer": 1,
+   "errors": {},
+   "id": "ph_speed",
+   "topic": "匀变速直线运动",
+   "kind": "复测",
+   "subject": "物理",
+   "reviewed": true
+  },
+  {
+   "title": "氧化还原反应",
+   "formula": "下列反应属于氧化还原反应的是？",
+   "options": [
+    "NaOH + HCl → NaCl + H₂O",
+    "Zn + 2HCl → ZnCl₂ + H₂↑",
+    "CaCO₃ → CaO + CO₂↑",
+    "NaCl + AgNO₃ → AgCl↓ + NaNO₃"
+   ],
+   "answer": 1,
+   "errors": {},
+   "id": "ch_redox",
+   "topic": "氧化还原反应",
+   "kind": "诊断",
+   "subject": "化学",
+   "reviewed": true
+  },
+  {
+   "title": "复习：物质的量",
+   "formula": "1 mol 水分子约含有多少个水分子？",
+   "options": [
+    "6.02×10²³",
+    "3.01×10²³",
+    "1.2×10²⁴",
+    "不确定"
+   ],
+   "answer": 0,
+   "errors": {},
+   "id": "ch_mole",
+   "topic": "物质的量",
+   "kind": "复测",
+   "subject": "化学",
+   "reviewed": true
+  },
+  {
+   "title": "细胞结构",
+   "formula": "下列结构中，植物细胞有而动物细胞没有的是？",
+   "options": [
+    "线粒体",
+    "细胞壁",
+    "细胞膜",
+    "核糖体"
+   ],
+   "answer": 1,
+   "errors": {},
+   "id": "bio_cell",
+   "topic": "细胞结构",
+   "kind": "诊断",
+   "subject": "生物",
+   "reviewed": true
+  },
+  {
+   "title": "复习：光合作用",
+   "formula": "光合作用主要在细胞的哪个结构中进行？",
+   "options": [
+    "叶绿体",
+    "线粒体",
+    "细胞核",
+    "液泡"
+   ],
+   "answer": 0,
+   "errors": {},
+   "id": "bio_photo",
+   "topic": "光合作用",
+   "kind": "复测",
+   "subject": "生物",
+   "reviewed": true
+  },
+  {
+   "title": "文艺复兴",
+   "formula": "文艺复兴最早兴起于哪个国家？",
+   "options": [
+    "法国",
+    "英国",
+    "意大利",
+    "德国"
+   ],
+   "answer": 2,
+   "errors": {},
+   "id": "his_renaissance",
+   "topic": "文艺复兴",
+   "kind": "诊断",
+   "subject": "历史",
+   "reviewed": true
+  },
+  {
+   "title": "复习：工业革命",
+   "formula": "第一次工业革命首先发生在哪个国家？",
+   "options": [
+    "英国",
+    "美国",
+    "法国",
+    "德国"
+   ],
+   "answer": 0,
+   "errors": {},
+   "id": "his_industrial",
+   "topic": "工业革命",
+   "kind": "复测",
+   "subject": "历史",
+   "reviewed": true
+  },
+  {
+   "title": "地球运动",
+   "formula": "地球自转的方向是？",
+   "options": [
+    "自东向西",
+    "自西向东",
+    "自南向北",
+    "自北向南"
+   ],
+   "answer": 1,
+   "errors": {},
+   "id": "geo_rotation",
+   "topic": "地球运动",
+   "kind": "诊断",
+   "subject": "地理",
+   "reviewed": true
+  },
+  {
+   "title": "复习：中国行政区划",
+   "formula": "我国面积最大的省级行政区是？",
+   "options": [
+    "西藏自治区",
+    "新疆维吾尔自治区",
+    "内蒙古自治区",
+    "青海省"
+   ],
+   "answer": 1,
+   "errors": {},
+   "id": "geo_province",
+   "topic": "中国行政区划",
+   "kind": "复测",
+   "subject": "地理",
+   "reviewed": true
+  },
+  {
+   "title": "政治制度",
+   "formula": "我国的根本政治制度是？",
+   "options": [
+    "民族区域自治制度",
+    "人民代表大会制度",
+    "基层群众自治制度",
+    "中国共产党领导的多党合作和政治协商制度"
+   ],
+   "answer": 1,
+   "errors": {},
+   "id": "pol_system",
+   "topic": "政治制度",
+   "kind": "诊断",
+   "subject": "政治",
+   "reviewed": true
+  },
+  {
+   "title": "复习：国家性质",
+   "formula": "我国的国家性质是？",
+   "options": [
+    "资产阶级专政",
+    "人民民主专政的社会主义国家",
+    "君主立宪制",
+    "联邦制"
+   ],
+   "answer": 1,
+   "errors": {},
+   "id": "pol_nature",
+   "topic": "国家性质",
+   "kind": "复测",
+   "subject": "政治",
+   "reviewed": true
+  }
+ ],
+ "selected": null,
+ "student": null,
+ "page": "home",
+ "role": "teacher"
+}
