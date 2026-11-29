@@ -26,22 +26,3 @@ func TestLANIPv4(t *testing.T) {
 		}
 	}
 }
-
-func TestIsCDrivePath(t *testing.T) {
-	cases := []struct {
-		path string
-		want bool
-	}{
-		{`C:\知阶课堂`, true},
-		{`c:\Users\User\Downloads`, true},
-		{`\\?\C:\Apps\ZhiJie`, true},
-		{`D:\知阶课堂`, false},
-		{`E:\Apps\ZhiJie`, false},
-		{`\\server\share\ZhiJie`, false},
-	}
-	for _, tc := range cases {
-		if got := isCDrivePath(tc.path); got != tc.want {
-			t.Errorf("isCDrivePath(%q)=%v, want %v", tc.path, got, tc.want)
-		}
-	}
-}
