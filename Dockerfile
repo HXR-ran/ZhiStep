@@ -5,6 +5,8 @@ COPY . .
 RUN go build -trimpath -ldflags="-s -w" -o /out/zhistep .
 
 FROM alpine:3.20
+RUN apk add --no-cache ca-certificates tzdata
+ENV TZ=Asia/Shanghai
 WORKDIR /app
 COPY --from=build /out/zhistep /app/ZhiStep
 COPY deploy/demo-data.json /app/classroom-data.json
