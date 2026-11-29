@@ -1918,7 +1918,11 @@ func main() {
 	}
 	selfCode = token()[:10]
 	fmt.Println("Self-study AI access code (share with trusted students only): " + selfCode)
-	ln, e := net.Listen("tcp4", ":8000")
+	bindPort := strings.TrimSpace(os.Getenv("PORT"))
+	if bindPort == "" {
+		bindPort = "8000"
+	}
+	ln, e := net.Listen("tcp4", ":"+bindPort)
 	if e != nil {
 		ln, e = net.Listen("tcp4", ":0")
 	}
